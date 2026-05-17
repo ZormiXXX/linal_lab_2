@@ -1,0 +1,5 @@
+batch_size,train_accuracy,test_accuracy,final_train_loss,final_val_loss
+batch=1,0.9314,0.9800,0.248029,0.123041
+batch=16,0.9314,0.9800,0.248018,0.128036
+batch=64,0.9229,0.9667,0.252947,0.142656
+batch=256,0.9114,0.9533,0.272800,0.175799

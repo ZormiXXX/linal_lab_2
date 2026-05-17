@@ -1,0 +1,2 @@
+run,train_accuracy,val_accuracy,test_accuracy,final_train_loss,final_val_loss
+baseline,0.8607,0.8857,0.8867,0.353020,0.249686

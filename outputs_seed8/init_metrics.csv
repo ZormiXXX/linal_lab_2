@@ -1,0 +1,4 @@
+initialization,train_accuracy,test_accuracy,final_train_loss,final_val_loss
+zero,0.9314,0.9733,0.249224,0.133954
+small_random,0.9314,0.9733,0.249223,0.133949
+large_random,0.8429,0.9000,0.815694,0.350880
